@@ -97,6 +97,8 @@ Pour configurer PostgreSQL avec les utilisateurs par défaut tapez :
 
 postgres étant le nom d'utilisateur par défaut et le mot de passe par défaut
 
+> A noter qu'il vous faudra modifier votre php.ini pour activer postgresql ;)
+
 ## Configurer notre répertoire de travail
 
 Par défaut apache va pointer sur un répertoire de défaut propre à ubuntu. Afin de pouvoir travailler dans le répertoire que nous avons créée au tout début de ce tutoriel, nous allons devoir faire des modifications dans la configuration d'apache. Pour cela tapez la ligne de commande suivante : 
