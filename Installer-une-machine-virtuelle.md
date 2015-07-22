@@ -152,3 +152,12 @@ Actualisez la page, et vous verrez apparaître la phrase mythique de php "Hello 
 Vous venez de créer votre fichier index.php dans votre répertoire de travail. Maintenant vous pouvez commencer à créer vos sous répertoires et commencer à travailler ;)
 
 Voilà j'espère que ce petit tutoriel vous a plus et si vous avez des soucis n'hésitez pas à laisser des commentaires ;)
+
+PS : Si vous souhaitez profiter de la toute dernière version de PHP (la 5.6) et profiter de nombreuses extensions installées par défaut. Je vous propose de réaliser une petite mise à jour : 
+
+    sudo add-apt-repository ppa:ondrej/php5-5.6
+    sudo apt-get update
+    sudo apt-get upgrade
+    sudo apt-get install php5
+
+Enjoy ;)
