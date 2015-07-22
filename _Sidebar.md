@@ -5,3 +5,5 @@
 [Vagrant](https://www.vagrantup.com/)
 
 [VirtualBox](https://www.virtualbox.org/)
+
+[PostgreSQL](http://docs.postgresql.fr/9.4/)
