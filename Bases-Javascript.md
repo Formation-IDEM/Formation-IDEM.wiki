@@ -1,4 +1,3 @@
-# Bases Javascript 
 
 ## Déclaration d'une variable
 `var maVariable = 123;`
@@ -19,10 +18,10 @@ Il existe plusieurs types de variable :
 * | : Condition OU
 
 ## Déclaration d'une fonction
-`function multiplier( parametre1, parametre2) {`
-    `// return permet de retourner une valeur lors de l'appel à cette fonction`
-    `return parametre1 * parametre2;`
-`}`
+    function multiplier( parametre1, parametre2) {
+        // return permet de retourner une valeur lors de l'appel à cette fonction
+        return parametre1 * parametre2;
+    }
 
 
 ## Appel de la fonction
@@ -31,12 +30,14 @@ Il existe plusieurs types de variable :
 
 ## Variable locale et variable globale
 Les variables définis à l'intérieur des fonctions sont "utilisables" seulement à l'intérieur de la fonction, exemple :
+    
+    function disBonjour() {
 
-function disBonjour() {
-    var message = "Hello";
+        var message = "Hello";
 
-    return message;
-}  
+        return message;
+
+    }
 
 Ceci déclenchera une erreur :
 `alert(message);` 
