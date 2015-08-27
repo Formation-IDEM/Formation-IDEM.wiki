@@ -7,5 +7,5 @@ http://stackoverflow.com/a/10640876
 [Tutoriel pour installer une machine virtuelle](https://github.com/Formation-IDEM/Formation-IDEM/wiki/Installer-une-machine-virtuelle) par Alexandre
 
 # Cours
-
+## Javascript
 ## JQuery
