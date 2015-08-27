@@ -31,14 +31,15 @@ Il existe plusieurs types de variable :
 
 ## Variable locale et variable globale
 Les variables définis à l'intérieur des fonctions sont "utilisables" seulement à l'intérieur de la fonction, exemple :
-`function disBonjour() {`
-    `var message = "Hello";`
-    `return message;`
-`}`   
+
+function disBonjour() {
+    var message = "Hello";
+
+    return message;
+}  
 
 Ceci déclenchera une erreur :
 `alert(message);` 
 
 Afin d'afficher notre message, il faudra faire appel à notre fonction précédemment créée :
 `alert(disBonjour());`
-
