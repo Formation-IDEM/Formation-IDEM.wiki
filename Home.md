@@ -5,6 +5,17 @@
 [Javascript](https://github.com/Formation-IDEM/Formation-IDEM/wiki/Bases-Javascript)
 
 ## JQuery
+jquery.com
+
+
+## Magento
+### Guide utilisateur 
+http://merch.docs.magento.com/ce/user_guide/Magento_Community_Edition_User_Guide.html
+
+### Theme
+http://jacques.sh/le-layout-sur-magento.html
+http://www.magenmarket.com/news-and-blog/how-to-create-a-custom-theme-in-magento.html
+http://code.tutsplus.com/articles/magento-theme-development-an-introduction--cms-21036
 
 
 
