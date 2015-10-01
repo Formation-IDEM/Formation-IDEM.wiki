@@ -6,21 +6,4 @@ info : http://blog.belvg.com/use-a-local-xml-file.html
 Découpe : http://bloggento.fr/maket/Idem/
 
 Code pour ajouter une classe sur les liens header :+1: <reference name="top.links">
-      <!-- add My Account -->
-                <!-- default position 10 -->
-                <action method="addLink" translate="label title" module="customer">
-                    <label>My Account</label>
-                    <url helper="customer/getAccountUrl"/>
-                    <title>My Account</title>
-                    <prepare/>
-                    <urlParams/>
-                    <position>10</position>
-                    <liParams>
-                        <class>top-account</class>
-                    </liParams>
-                    <aParams>
-                        <class>top-account-a</class>
-                    </aParams>
-                    <beforeText/>
-                    <afterText/>
-                </action>
+      https://gist.github.com/jasontipton/d5421b21514a3d5030ad
