@@ -80,5 +80,5 @@ Ajouter les données enrichies schema.org
 
 https://developers.google.com/structured-data/testing-tool/
 
-url à tester 
+url pour tester
 http://huiles-et-nature.fr/huile-41.html
