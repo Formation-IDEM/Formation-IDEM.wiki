@@ -36,9 +36,9 @@ Avec ou sans www
 La tendance actuelle est plutôt au url courte préférer donc sans. Dans tous les cas il ne faut pas dupliquer les pages, donc pensez a rediriger les urls.  Selon la méthode choisie il ne faut pas oublier de rediriger l'autre, pour éviter que de précieux lien ne pointe pas correctement sur le site.
 La configuration originale choisie se configure dans le back office :
  Système > Configuration > Général > Web :
-	=> non sécurisé => http://huiles-et-nature.fr/
-	=> Sécurisé =>  https://huiles-et-nature.fr/  (https si vous disposez d'un certificat de sécurité, dans le cas contraire remette la même url que sur l'option non séurisé.
-Ici nous avons choisie sans les www. Il faut donc pensez à rediriger la version avec les www (www.http://huiles-et-nature.fr/) vers http://huiles-et-nature.fr/. Une option est disponible pour cela dans le back office
+	=> non sécurisé => http://site.fr/
+	=> Sécurisé =>  https://site.fr/  (https si vous disposez d'un certificat de sécurité, dans le cas contraire remette la même url que sur l'option non séurisé.
+Ici nous avons choisie sans les www. Il faut donc pensez à rediriger la version avec les www (www.http://site.fr/) vers http://site.fr/. Une option est disponible pour cela dans le back office
  Système > Configuration > Général > Web => option d'url => Rediriger automatiquement vers l'URL de base => oui 
 Pour un paramétrage plus optimal il est préférable de le faire via le htacces ( voir avec votre hébergeur ou voir section hebergement de ce guide en section 5).
 Pour que la redirection soit effective il faut faire pointer les 2 versions du noms de domaine vers le serveur qui héberge votre site (voir avec votre hébergeur magento)
