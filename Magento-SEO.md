@@ -64,11 +64,11 @@ urlSite/home
 +1: supprimer l'indexation de la page d'accueil en triple.
 
 suprimer l'indexation des pages suivantes 
-Page contact
-page commentaire client
-pages comptes clients
-supprimer l'indexation des pages filtres magento ( layered navigation )
-supprimer le duplicate content sur les catégories ( filtre , pager, sorter...)
+* Page contact
+* page commentaire client
+* pages comptes clients
+* supprimer l'indexation des pages filtres magento ( layered navigation )
+* supprimer le duplicate content sur les catégories ( filtre , pager, sorter...)
 
 sur la 1er catégorie du site appliquer une canonical différents
 
