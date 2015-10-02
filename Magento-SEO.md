@@ -68,7 +68,9 @@ suprimer l'indexation des pages suivantes
 * supprimer l'indexation des pages filtres magento ( layered navigation )
 * supprimer le duplicate content sur les catégories ( filtre , pager, sorter...)
 
-sur la 1er catégorie du site appliquer une canonical différents
+sur la 1er catégorie du site appliquer une url canonical différents
+
+Structurer correctement le html de la page produit ( hierarchie des hn).
 
 pensez a désinder les page cms de base de magento :+1:
  https://www.google.fr/search?q=inurl:mr-bricolage.fr/about-magento-demo-store&ie=utf-8&oe=utf-8&gws_rd=cr&ei=PisOVuvhCMXxatGbr4AO
