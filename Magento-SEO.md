@@ -77,3 +77,5 @@ pensez a désinder les page cms de base de magento :+1:
 
 # Allez plus loin 
 Ajouter les données enrichies schema.org
+
+https://developers.google.com/structured-data/testing-tool/
