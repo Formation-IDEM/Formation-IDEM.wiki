@@ -74,3 +74,6 @@ sur la 1er catégorie du site appliquer une canonical différents
 
 pensez a désinder les page cms de base de magento :+1:
  https://www.google.fr/search?q=inurl:mr-bricolage.fr/about-magento-demo-store&ie=utf-8&oe=utf-8&gws_rd=cr&ei=PisOVuvhCMXxatGbr4AO
+
+# Allez plus loin 
+Ajouter les données enrichies schema.org
