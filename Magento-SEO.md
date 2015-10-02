@@ -1,5 +1,4 @@
-Config
-uration de base
+# Configuration de base
 Activation de l'url rewrinting 
 Système > configuration > général > Web > Optimisation pour les moteurs de recherches
 	=> Utiliser les réécritures du serveur web => OUI
@@ -16,7 +15,7 @@ Maitriser les urls de base
 Back office : Système > Configuration > Général > Web :
  -Option d'url => Ajouter le code du magasin aux Urls => non
 
-Préfixes de vos urls.
+# Préfixes de vos urls.
 Avec ou sans www
 pensez a rediriger les www vers le nom de domaine.
 
@@ -43,7 +42,7 @@ Ici nous avons choisie sans les www. Il faut donc pensez à rediriger la version
 Pour un paramétrage plus optimal il est préférable de le faire via le htacces ( voir avec votre hébergeur ou voir section hebergement de ce guide en section 5).
 Pour que la redirection soit effective il faut faire pointer les 2 versions du noms de domaine vers le serveur qui héberge votre site (voir avec votre hébergeur magento)
 
-Maitriser vos suffixe d'url
+# Maitriser vos suffixe d'url
 Gardez une cohérences dans vos urls. Choisisssez dans systeme configuration catalogue => optimisation pour les moteurs de recherche un suffixe en .html ( ou autre ). Toutes vos fiches produits ce terminerons par ce suffixe .html
 Monsite.com/polles-a-bois-vx2000.html
 Gardez cette cohérences pour les autres pages, comme les pages Cms.
@@ -55,15 +54,14 @@ meta ou robots.txt
 il faut prévi
 légier la méta.
 
-Homepage
+# Homepage
 Par défaut la homepage de magento est indéxé 3 fois
 urlSite/index.php
 urlSite/home
 
-il faut en garde qu'une
 
-
-Exercice :+1: supprimer l'indexation de la page d'accueil en triple.
+# Exercice :
++1: supprimer l'indexation de la page d'accueil en triple.
 
 suprimer l'indexation des pages suivantes 
 Page contact
