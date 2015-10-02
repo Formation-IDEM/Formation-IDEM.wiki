@@ -37,10 +37,8 @@ La configuration originale choisie se configure dans le back office :
  Système > Configuration > Général > Web :
 	=> non sécurisé => http://site.fr/
 	=> Sécurisé =>  https://site.fr/  (https si vous disposez d'un certificat de sécurité, dans le cas contraire remette la même url que sur l'option non séurisé.
-Ici nous avons choisie sans les www. Il faut donc pensez à rediriger la version avec les www (www.http://site.fr/) vers http://site.fr/. Une option est disponible pour cela dans le back office
- Système > Configuration > Général > Web => option d'url => Rediriger automatiquement vers l'URL de base => oui 
-Pour un paramétrage plus optimal il est préférable de le faire via le htacces ( voir avec votre hébergeur ou voir section hebergement de ce guide en section 5).
-Pour que la redirection soit effective il faut faire pointer les 2 versions du noms de domaine vers le serveur qui héberge votre site (voir avec votre hébergeur magento)
+
+
 
 # Maitriser vos suffixe d'url
 Gardez une cohérences dans vos urls. Choisisssez dans systeme configuration catalogue => optimisation pour les moteurs de recherche un suffixe en .html ( ou autre ). Toutes vos fiches produits ce terminerons par ce suffixe .html
