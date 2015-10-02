@@ -79,3 +79,6 @@ pensez a désinder les page cms de base de magento :+1:
 Ajouter les données enrichies schema.org
 
 https://developers.google.com/structured-data/testing-tool/
+
+url à tester 
+http://huiles-et-nature.fr/huile-41.html
